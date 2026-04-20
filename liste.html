@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Liste des élèves</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📋 Liste des Élèves</h1>
+</header>
+
+<nav>
+    <a href="index.html">Accueil</a>
+    <a href="enregistrement.html">Enregistrement</a>
+    <a href="liste.html">Liste</a>
+</nav>
+
+<div class="container">
+    
+    <div class="card">
+        <h3>📊 Nombre total d'élèves : <span id="total"></span></h3>
+    </div>
+    
+    <div class="card">
+        <input type="text" id="search" placeholder="🔍 Rechercher..." onkeyup="rechercher()">
+    </div>
+
+<div class="container">
+    <table>
+        <thead>
+            <tr>
+                <th>Nom</th>
+                <th>École</th>
+                <th>Pays</th>
+                <th>Classe</th>
+                <th>Âge</th>
+                <th>Date de naissance</th>
+            </tr>
+        </thead>
+        <tbody id="tableEleves"></tbody>
+    </table>
+</div>
+
+<script src="script.js"></script>
+<script>
+    afficherEleves();
+</script>
+
+</body>
+</html>

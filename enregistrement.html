@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enregistrement</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📝 Enregistrer un Élève</h1>
+</header>
+
+<nav>
+    <a href="index.html">Accueil</a>
+    <a href="enregistrement.html">Enregistrement</a>
+    <a href="liste.html">Liste</a>
+</nav>
+
+<div class="container">
+    <div class="card">
+        <input type="text" id="nom" placeholder="Nom">
+        <input type="text" id="ecole" placeholder="École">
+        <input type="text" id="pays" placeholder="Pays">
+        <input type="text" id="classe" placeholder="Classe">
+        <input type="number" id="age" placeholder="Âge">
+        <input type="date" id="dateNaissance">
+
+        <button onclick="ajouterEleve()">Enregistrer</button>
+        
+        <p id="message" style="text-align:center; font-weight:bold;"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
